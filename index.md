@@ -1,18 +1,10 @@
 # About Me
 
-I'm a software engineer for the Google Cloud [Cluster Toolkit][tk].
-The Toolkit is an open source tool that makes it easy to use Terraform,
-Packer, and Ansible to provision custom HPC/AI/ML infrastructure in Google
-Cloud following our best practices.
-
-- [YouTube Series](https://goo.gle/HPCToolkitPlaylist)
-- [Toolkit on GitHub](https://github.com/GoogleCloudPlatform/cluster-toolkit)
-
-I joined the Toolkit in its first round of hires and led the implementation
-and support for GPU-based AI/ML workloads under Slurm. I prioritize the customer
-perspective and helped grow the Toolkit from an idea to a fully-supported Cloud
-Product with significant spend in key segments (e.g.,
-[World Labs selection of Toolkit][wl]). 
+I'm a Member of Technical Staff at Microsoft AI, building and operating CPU
+and GPU infrastructure for LLM training. I've standardized cluster deployments
+across six Azure regions and neocloud providers, cutting deployment time from
+days to hours, and built fleet telemetry that scales to petabytes per day.
+I help teams use these clusters throughout the training lifecycle.
 
 ## Professional Information
 
@@ -20,6 +12,15 @@ Product with significant spend in key segments (e.g.,
 * [LinkedIn](https://www.linkedin.com/in/tpdownes/)
 
 ## Former lives
+
+At Google, I was an early engineer on the [Cluster Toolkit][tk], an open source
+tool for provisioning HPC and AI/ML infrastructure on Google Cloud. I led
+implementation and support for GPU workloads under Slurm and helped grow the
+Toolkit into a fully supported Cloud product used by customers such as
+[World Labs][wl].
+
+- [YouTube Series](https://goo.gle/HPCToolkitPlaylist)
+- [Toolkit on GitHub](https://github.com/GoogleCloudPlatform/cluster-toolkit)
 
 I joined Google in its Professional Services organization, focused on HPC
 customers. Examples of my work include:
